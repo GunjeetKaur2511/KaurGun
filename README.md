@@ -8,6 +8,7 @@ A collection of Leetcode Questions to ace the coding interviews!
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/GunjeetKaur2511/KaurGun/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/GunjeetKaur2511/KaurGun/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GunjeetKaur2511/KaurGun/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Stack
 |  |
 | ------- |
@@ -22,6 +23,7 @@ A collection of Leetcode Questions to ace the coding interviews!
 |  |
 | ------- |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/GunjeetKaur2511/KaurGun/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GunjeetKaur2511/KaurGun/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Array
 |  |
 | ------- |
@@ -30,6 +32,7 @@ A collection of Leetcode Questions to ace the coding interviews!
 ## Dynamic Programming
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GunjeetKaur2511/KaurGun/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3665-twisted-mirror-path-count](https://github.com/GunjeetKaur2511/KaurGun/tree/master/3665-twisted-mirror-path-count) |
 ## Matrix
 |  |
