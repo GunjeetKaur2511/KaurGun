@@ -27,6 +27,7 @@ A collection of Leetcode Questions to ace the coding interviews!
 ## Array
 |  |
 | ------- |
+| [2256-minimum-average-difference](https://github.com/GunjeetKaur2511/KaurGun/tree/master/2256-minimum-average-difference) |
 | [3665-twisted-mirror-path-count](https://github.com/GunjeetKaur2511/KaurGun/tree/master/3665-twisted-mirror-path-count) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/GunjeetKaur2511/KaurGun/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Dynamic Programming
@@ -42,4 +43,8 @@ A collection of Leetcode Questions to ace the coding interviews!
 |  |
 | ------- |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/GunjeetKaur2511/KaurGun/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/GunjeetKaur2511/KaurGun/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
