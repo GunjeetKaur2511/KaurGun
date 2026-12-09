@@ -9,6 +9,7 @@ A collection of Leetcode Questions to ace the coding interviews!
 | [1021-remove-outermost-parentheses](https://github.com/GunjeetKaur2511/KaurGun/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/GunjeetKaur2511/KaurGun/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GunjeetKaur2511/KaurGun/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3884-first-matching-character-from-both-ends](https://github.com/GunjeetKaur2511/KaurGun/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -47,4 +48,8 @@ A collection of Leetcode Questions to ace the coding interviews!
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/GunjeetKaur2511/KaurGun/tree/master/2256-minimum-average-difference) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/GunjeetKaur2511/KaurGun/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
