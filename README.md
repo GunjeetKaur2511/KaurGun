@@ -25,11 +25,13 @@ A collection of Leetcode Questions to ace the coding interviews!
 | ------- |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/GunjeetKaur2511/KaurGun/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GunjeetKaur2511/KaurGun/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GunjeetKaur2511/KaurGun/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Array
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/GunjeetKaur2511/KaurGun/tree/master/2256-minimum-average-difference) |
 | [3665-twisted-mirror-path-count](https://github.com/GunjeetKaur2511/KaurGun/tree/master/3665-twisted-mirror-path-count) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GunjeetKaur2511/KaurGun/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/GunjeetKaur2511/KaurGun/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Dynamic Programming
 |  |
@@ -43,6 +45,7 @@ A collection of Leetcode Questions to ace the coding interviews!
 ## Math
 |  |
 | ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GunjeetKaur2511/KaurGun/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/GunjeetKaur2511/KaurGun/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Prefix Sum
 |  |
@@ -52,4 +55,8 @@ A collection of Leetcode Questions to ace the coding interviews!
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/GunjeetKaur2511/KaurGun/tree/master/3884-first-matching-character-from-both-ends) |
+## Sorting
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GunjeetKaur2511/KaurGun/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
